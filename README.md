@@ -38,7 +38,6 @@ Built with **WXT**, **React 19**, **TypeScript**, and **Tailwind CSS v4**.
 
 ### Optional AI Mode (BYOK via Groq)
 Every core feature works completely offline/locally without AI. When you add a **Groq API key** and enable **AI Mode** in Settings, Sidekick unlocks and enhances workflows via the background service worker (`llama-3.3-70b-versatile` and `llama-3.1-8b-instant`):
-- **Explain Selection:** Highlight text on any page and click **Explain Selection**.
 - **Alt + Hover Jargon Lookup:** Hold `Alt` and hover over unfamiliar terms for inline definitions (cached locally with LRU eviction).
 - **Smart Upgrades:** AI-assisted task splitting, tab grouping, bookmark tagging, query expansion, and article summarization.
 
