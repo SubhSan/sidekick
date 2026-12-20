@@ -1,5 +1,7 @@
 # Sidekick
 
+This extension was built as learning project in order to get familiar with **Vibe Coding** with the help of **Google Antigravity ADE** (Agentic Development Environment)
+
 A privacy-first **Chrome Manifest V3** extension that replaces the New Tab page with a personal productivity dashboard and adds browser-wide tab management, focus blocking, reading mode, and an optional BYOK (Bring Your Own Key) AI assistant.
 
 Built with **WXT**, **React 19**, **TypeScript**, and **Tailwind CSS v4**.
